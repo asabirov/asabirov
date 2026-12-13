@@ -19,6 +19,6 @@ I made these from coding-agent work. Install and use them, and send issues or pu
 - [everything-to-pdf](https://github.com/asabirov/anything-to-pdf-skill): converts Markdown, text, code, images, local HTML or a web page to PDF.
 - [security-risk](https://github.com/asabirov/security-risk-skill): reviews a written design for security risk, and assesses only a target that you authorized.
 - [strict-checks](https://github.com/asabirov/strict-checks-skill): adds, runs and tunes one `make check` for a Go or TypeScript repository: linters, size and complexity limits, dead code, coverage, vulnerable dependencies and secrets.
-- [sketch](https://github.com/asabirov/sketch-skill): draws disposable one-ink UI sketches from 37 page templates in 18 categories and a library of 156 patterns.
+- [sketch](https://github.com/asabirov/sketch-skill): draws disposable one-ink UI sketches from page templates and a library of UI patterns.
 
 Reach me on [LinkedIn](https://www.linkedin.com/in/asabirov/) or [X](https://x.com/artsabirov) if you want to talk.
